@@ -1,0 +1,63 @@
+# Dependencies
+node_modules/
+package-lock.json
+package.json
+yarn.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build files
+dist/
+build/
+out/
+*.min.js
+*.min.css
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+temp/
+
+# Screenshots and exports
+screenshots/
+exports/
+*.psd
+*.sketch
+*.fig
+
+# Backup files
+*.bak
+*.backup
+*old
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Personal files
+personal/
+private/
+notes.txt
